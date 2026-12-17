@@ -1,4 +1,4 @@
-# Hunde las Tablas — v0.3.4
+# Hunde las Tablas — v0.3.5
 
 Juego educativo de batalla naval para dos jugadores. Incluye salas online con códigos de sala de 4–8 caracteres (6 aleatorios por defecto), mira compartida, cambio directo de objetivo y recompensas obligatorias. **No está publicado todavía.** No contiene claves ni cuentas de terceros.
 
@@ -33,7 +33,7 @@ Usa un proyecto independiente del de Pasaporte Gambín. No compartas la clave se
 ```powershell
 git init
 git add .
-git commit -m "Hunde las Tablas v0.3.4"
+git commit -m "Hunde las Tablas v0.3.5"
 git branch -M main
 git remote add origin https://github.com/TU_USUARIO/hunde-las-tablas.git
 git push -u origin main
@@ -107,3 +107,6 @@ Documentación: https://docs.netlify.com/build/functions/configuration/ · https
 - Paletas completas para fondos, paneles, formularios, botones, inventarios, avisos y tableros; luces nocturnas solo en barcos propios y en colocación, reflejos cálidos y detalles de hielo. Se mantienen los estados de combate.
 - `python tests/browser_themes.py` comprueba las cuatro paletas con estilos computados, preservación de formularios, luces propias y ancho móvil.
 - Sin cambios SQL respecto a v0.3.3. Si es un proyecto nuevo, ejecuta el esquema incluido. Para uso por dos personas, prueba primero el plan de alojamiento sin comprometer gastos; el polling consume invocaciones y tráfico, por lo que hay que vigilar las cuotas. No se ha realizado el despliegue en cuentas reales.
+
+### v0.3.5 — Radar visible
+Resultado privado con confirmación manual, aviso y casillas marcadas durante el turno. Se conserva al recuperar la sala. No requiere migraciones SQL.
