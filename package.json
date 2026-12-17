@@ -1,0 +1,14 @@
+{
+  "name": "hunde-las-tablas",
+  "version": "0.3.4",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "build": "node build.js",
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
